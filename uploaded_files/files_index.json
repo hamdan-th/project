@@ -1,0 +1,349 @@
+{
+  "documents": [],
+  "tables_parsed": [],
+  "tables_source_info": [],
+  "images": [
+    {
+      "original_name": "yemen_qaat_logo-J8bDGhRD",
+      "file_name": "yemen_qaat_logo-J8bDGhRD.png",
+      "file_path": "/workspace/yemen_qaat_review/public/images/yemen_qaat_logo-J8bDGhRD.png",
+      "rel_path": "images/yemen_qaat_logo-J8bDGhRD.png",
+      "file_type": "png",
+      "category": "images"
+    },
+    {
+      "original_name": "more",
+      "file_name": "more.png",
+      "file_path": "/workspace/yemen_qaat_review/public/images/more.png",
+      "rel_path": "images/more.png",
+      "file_type": "png",
+      "category": "images"
+    },
+    {
+      "original_name": "less",
+      "file_name": "less.png",
+      "file_path": "/workspace/yemen_qaat_review/public/images/less.png",
+      "rel_path": "images/less.png",
+      "file_type": "png",
+      "category": "images"
+    },
+    {
+      "original_name": "console",
+      "file_name": "console.png",
+      "file_path": "/workspace/yemen_qaat_review/public/images/console.png",
+      "rel_path": "images/console.png",
+      "file_type": "png",
+      "category": "images"
+    }
+  ],
+  "summary": {
+    "total_files": 37,
+    "by_category": {
+      "documents": 0,
+      "tables_parsed": 0,
+      "tables_source_info": 0,
+      "images": 4,
+      "document": 33
+    },
+    "processing_time": null
+  },
+  "document": [
+    {
+      "original_name": "INSTALLATION_GUIDE",
+      "file_name": "INSTALLATION_GUIDE.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/INSTALLATION_GUIDE.md",
+      "file_type": "md",
+      "category": "document",
+      "summary": "Processed INSTALLATION_GUIDE for coding",
+      "source_id": "2002448493002174464"
+    },
+    {
+      "original_name": "top_level",
+      "file_name": "top_level.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/top_level.md",
+      "file_type": "txt",
+      "category": "document",
+      "summary": "Processed top_level for coding",
+      "source_id": "2002446917655146531"
+    },
+    {
+      "original_name": "entry_points",
+      "file_name": "entry_points.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/entry_points.md",
+      "file_type": "txt",
+      "category": "document",
+      "summary": "Processed entry_points for coding",
+      "source_id": "2002446917655146530"
+    },
+    {
+      "original_name": "top_level",
+      "file_name": "top_level.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/top_level.md",
+      "file_type": "txt",
+      "category": "document",
+      "summary": "Processed top_level for coding",
+      "source_id": "2002446917655146529"
+    },
+    {
+      "original_name": "LICENSE",
+      "file_name": "LICENSE.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/LICENSE.md",
+      "file_type": "txt",
+      "category": "document",
+      "summary": "Processed LICENSE for coding",
+      "source_id": "2002446917655146528"
+    },
+    {
+      "original_name": "vendor",
+      "file_name": "vendor.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/vendor.md",
+      "file_type": "txt",
+      "category": "document",
+      "summary": "Processed vendor for coding",
+      "source_id": "2002446917655146526"
+    },
+    {
+      "original_name": "entry_points",
+      "file_name": "entry_points.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/entry_points.md",
+      "file_type": "txt",
+      "category": "document",
+      "summary": "Processed entry_points for coding",
+      "source_id": "2002446917655146527"
+    },
+    {
+      "original_name": "top_level",
+      "file_name": "top_level.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/top_level.md",
+      "file_type": "txt",
+      "category": "document",
+      "summary": "Processed top_level for coding",
+      "source_id": "2002446917655146525"
+    },
+    {
+      "original_name": "requirements",
+      "file_name": "requirements.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/requirements.md",
+      "file_type": "txt",
+      "category": "document",
+      "summary": "Processed requirements for coding",
+      "source_id": "2002446917655146522"
+    },
+    {
+      "original_name": "LICENSE",
+      "file_name": "LICENSE.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/LICENSE.md",
+      "file_type": "txt",
+      "category": "document",
+      "summary": "Processed LICENSE for coding",
+      "source_id": "2002446917655146524"
+    },
+    {
+      "original_name": "LICENSE",
+      "file_name": "LICENSE.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/LICENSE.md",
+      "file_type": "txt",
+      "category": "document",
+      "summary": "Processed LICENSE for coding",
+      "source_id": "2002446917655146523"
+    },
+    {
+      "original_name": "LICENSE",
+      "file_name": "LICENSE.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/LICENSE.md",
+      "file_type": "txt",
+      "category": "document",
+      "summary": "Processed LICENSE for coding",
+      "source_id": "2002446917655146520"
+    },
+    {
+      "original_name": "ICON_LICENSE",
+      "file_name": "ICON_LICENSE.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/ICON_LICENSE.md",
+      "file_type": "md",
+      "category": "document",
+      "summary": "Processed ICON_LICENSE for coding",
+      "source_id": "2002446917655146517"
+    },
+    {
+      "original_name": "top_level",
+      "file_name": "top_level.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/top_level.md",
+      "file_type": "txt",
+      "category": "document",
+      "summary": "Processed top_level for coding",
+      "source_id": "2002446917655146515"
+    },
+    {
+      "original_name": "type_migration_guidelines",
+      "file_name": "type_migration_guidelines.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/type_migration_guidelines.md",
+      "file_type": "txt",
+      "category": "document",
+      "summary": "Processed type_migration_guidelines for coding",
+      "source_id": "2002446917655146514"
+    },
+    {
+      "original_name": "top_level",
+      "file_name": "top_level.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/top_level.md",
+      "file_type": "txt",
+      "category": "document",
+      "summary": "Processed top_level for coding",
+      "source_id": "2002446917655146513"
+    },
+    {
+      "original_name": "LICENSE",
+      "file_name": "LICENSE.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/LICENSE.md",
+      "file_type": "txt",
+      "category": "document",
+      "summary": "Processed LICENSE for coding",
+      "source_id": "2002446917655146512"
+    },
+    {
+      "original_name": "AUTHORS",
+      "file_name": "AUTHORS.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/AUTHORS.md",
+      "file_type": "txt",
+      "category": "document",
+      "summary": "Processed AUTHORS for coding",
+      "source_id": "2002446917655146511"
+    },
+    {
+      "original_name": "entry_points",
+      "file_name": "entry_points.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/entry_points.md",
+      "file_type": "txt",
+      "category": "document",
+      "summary": "Processed entry_points for coding",
+      "source_id": "2002446917655146510"
+    },
+    {
+      "original_name": "LICENSE",
+      "file_name": "LICENSE.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/LICENSE.md",
+      "file_type": "txt",
+      "category": "document",
+      "summary": "Processed LICENSE for coding",
+      "source_id": "2002446917655146507"
+    },
+    {
+      "original_name": "top_level",
+      "file_name": "top_level.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/top_level.md",
+      "file_type": "txt",
+      "category": "document",
+      "summary": "Processed top_level for coding",
+      "source_id": "2002446917655146508"
+    },
+    {
+      "original_name": "vendor",
+      "file_name": "vendor.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/vendor.md",
+      "file_type": "txt",
+      "category": "document",
+      "summary": "Processed vendor for coding",
+      "source_id": "2002446917655146509"
+    },
+    {
+      "original_name": "LICENSE",
+      "file_name": "LICENSE.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/LICENSE.md",
+      "file_type": "txt",
+      "category": "document",
+      "summary": "Processed LICENSE for coding",
+      "source_id": "2002446917655146506"
+    },
+    {
+      "original_name": "entry_points",
+      "file_name": "entry_points.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/entry_points.md",
+      "file_type": "txt",
+      "category": "document",
+      "summary": "Processed entry_points for coding",
+      "source_id": "2002446917655146505"
+    },
+    {
+      "original_name": "top_level",
+      "file_name": "top_level.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/top_level.md",
+      "file_type": "txt",
+      "category": "document",
+      "summary": "Processed top_level for coding",
+      "source_id": "2002446917655146503"
+    },
+    {
+      "original_name": "top_level",
+      "file_name": "top_level.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/top_level.md",
+      "file_type": "txt",
+      "category": "document",
+      "summary": "Processed top_level for coding",
+      "source_id": "2002446917655146502"
+    },
+    {
+      "original_name": "LICENSE",
+      "file_name": "LICENSE.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/LICENSE.md",
+      "file_type": "txt",
+      "category": "document",
+      "summary": "Processed LICENSE for coding",
+      "source_id": "2002446917655146504"
+    },
+    {
+      "original_name": "LICENSE",
+      "file_name": "LICENSE.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/LICENSE.md",
+      "file_type": "txt",
+      "category": "document",
+      "summary": "Processed LICENSE for coding",
+      "source_id": "2002446917655146501"
+    },
+    {
+      "original_name": "entry_points",
+      "file_name": "entry_points.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/entry_points.md",
+      "file_type": "txt",
+      "category": "document",
+      "summary": "Processed entry_points for coding",
+      "source_id": "2002446917655146500"
+    },
+    {
+      "original_name": "README",
+      "file_name": "README.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/README.md",
+      "file_type": "md",
+      "category": "document",
+      "summary": "Processed README for coding",
+      "source_id": "2002446917655146499"
+    },
+    {
+      "original_name": "LICENSE",
+      "file_name": "LICENSE.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/LICENSE.md",
+      "file_type": "txt",
+      "category": "document",
+      "summary": "Processed LICENSE for coding",
+      "source_id": "2002446917655146496"
+    },
+    {
+      "original_name": "LICENSE",
+      "file_name": "LICENSE.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/LICENSE.md",
+      "file_type": "txt",
+      "category": "document",
+      "summary": "Processed LICENSE for coding",
+      "source_id": "2002446917655146498"
+    },
+    {
+      "original_name": "LICENSE",
+      "file_name": "LICENSE.md",
+      "file_path": "/workspace/yemen_qaat_review/uploaded_files/documents/LICENSE.md",
+      "file_type": "txt",
+      "category": "document",
+      "summary": "Processed LICENSE for coding",
+      "source_id": "2002446917655146497"
+    }
+  ]
+}
